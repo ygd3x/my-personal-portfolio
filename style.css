@@ -162,5 +162,20 @@ textarea[aria-invalid="true"] {
 border: 2px solid #ff4d5a;
 outline: 2px solid #ff4d5a;
 }
+/* Accessible project links */
+a {
+color: #ff8a8a;
+font-weight: bold;
+text-decoration: underline;
+}
+
+a:hover {
+color: #ffffff;
+}
+
+a:focus {
+outline: 3px solid #ffffff;
+outline-offset: 3px;
+}
 
 
